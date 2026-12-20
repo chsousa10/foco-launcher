@@ -1,4 +1,4 @@
-# Foco Launcher
+# Hidden (Foco Launcher)
 
 Tela inicial (launcher) Android com tema escuro no estilo do Foco.
 

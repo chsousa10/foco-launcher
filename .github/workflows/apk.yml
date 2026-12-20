@@ -27,15 +27,15 @@ jobs:
                 run: gradle assembleRelease --no-daemon
 
             -   name: Publicar em Releases
-                run: cp app/build/outputs/apk/release/app-release.apk Foco-Launcher.apk
+                run: cp app/build/outputs/apk/release/app-release.apk Hidden.apk
 
             -   uses: softprops/action-gh-release@v2
                 with:
                     tag_name: v1.0-${{ github.run_number }}
-                    name: Foco Launcher (build ${{ github.run_number }})
+                    name: Hidden (build ${{ github.run_number }})
                     body: |
                         Launcher escuro no estilo Foco com apps ocultos.
                         Pinça (abrindo dois dedos) na tela inicial abre os apps ocultos com PIN.
-                        Baixe o Foco-Launcher.apk abaixo e instale no celular.
-                    files: Foco-Launcher.apk
+                        Baixe o Hidden.apk abaixo e instale no celular.
+                    files: Hidden.apk
                     make_latest: true
